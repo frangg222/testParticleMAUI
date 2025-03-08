@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="testParticle.MainPage"
+             BackgroundColor="Transparent"
+             >
+
+    <Grid>
+        <!-- WebView como fondo -->
+        <WebView x:Name="MyWebView"
+                 VerticalOptions="FillAndExpand"
+                 HorizontalOptions="FillAndExpand"
+                 BackgroundColor="Transparent"
+                />
+
+        <!-- Contenido de la App -->
+        <StackLayout VerticalOptions="Center" HorizontalOptions="Center">
+           
+        </StackLayout>
+    </Grid>
+
+</ContentPage>
